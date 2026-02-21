@@ -1,6 +1,5 @@
 # OIB-SIP Data Analytics Internship  
-## Task 3 – Data cleaning 
-
+## Task 3 – Data cleaning and Preprocessing
 ---
 
 ## 📖 Project Overview  
